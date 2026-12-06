@@ -1,0 +1,134 @@
+[
+  {
+    "id": "citizen-shinkori-2017",
+    "title": "신고리 5·6호기 공론화",
+    "country": "대한민국",
+    "date": "2017",
+    "participants": "최종 종합토론회 시민참여단 471명",
+    "fit": "국내 시민 숙의의 대표 사례. 건설 재개 여부와 장기 원전 정책 방향을 분리해 비교하기 좋습니다.",
+    "result": "최종 선택은 건설 재개 59.5%, 중단 40.5%. 위원회는 건설 재개를 권고했습니다.",
+    "type": "share",
+    "metric": "건설 재개·중단 최종 선택",
+    "rows": [
+      {
+        "label": "건설 재개",
+        "post": 59.5
+      },
+      {
+        "label": "건설 중단",
+        "post": 40.5
+      }
+    ],
+    "note": "최종 양자선택 결과입니다. 1차 국민조사 20,006명과 최종 시민참여단의 분모를 섞어 같은 사람의 변화로 그리지 않습니다.",
+    "dataBoundary": "개인별 연결 응답·발언 자료는 아직 확보하지 않았습니다. 실행 화면에서는 명시적으로 설정한 가상 시민 관점을 추가·제외하며, 실제 참여자의 재현으로 표시하지 않습니다.",
+    "sources": [
+      {
+        "id": "citizen-shinkori-report",
+        "title": "공론화위원회 시민참여형조사 보고서 발표문, 2017.10.20",
+        "url": "https://www.opm.go.kr/opm/news/press-release.do?articleNo=148418&attachNo=119839&mode=download",
+        "localFile": "citizen-shinkori-2017.pdf",
+        "sha256": "f30c0995c409b6ea4ac8373cee0f8b7777d911beb433589df08cfbead1429579"
+      }
+    ],
+    "simulationCaseId": "citizen-shinkori-2017"
+  },
+  {
+    "id": "citizen-admissions-2018",
+    "title": "대입제도 개편 공론화",
+    "country": "대한민국",
+    "date": "2018",
+    "participants": "두 차례 숙의를 마친 시민참여단 490명",
+    "fit": "명확한 승자가 없는 결과를 보여주기 가장 좋은 국내 사례입니다. 네 대안을 서로 독립적으로 평가했습니다.",
+    "result": "의제 1이 3.40점, 의제 2가 3.27점이었지만 두 의제 간 통계적으로 유의미한 차이는 없었다고 발표했습니다.",
+    "type": "mean",
+    "metric": "의제별 독립 지지도 · 5점 척도",
+    "rows": [
+      {
+        "label": "의제 1",
+        "post": 3.4,
+        "support": 52.5
+      },
+      {
+        "label": "의제 2",
+        "post": 3.27,
+        "support": 48.1
+      },
+      {
+        "label": "의제 3",
+        "post": 2.99,
+        "support": 37.1
+      },
+      {
+        "label": "의제 4",
+        "post": 3.14,
+        "support": 44.4
+      }
+    ],
+    "note": "사지선다 투표가 아닙니다. 평균과 지지율을 각 의제별로 읽어야 하며, 네 지지율의 합계는 100%가 아닙니다.",
+    "dataBoundary": "개인별 연결 응답·발언 자료는 아직 확보하지 않았습니다. 실행 화면에서는 명시적으로 설정한 가상 시민 관점을 추가·제외하며, 실제 참여자의 재현으로 표시하지 않습니다.",
+    "sources": [
+      {
+        "id": "citizen-admissions-briefing",
+        "title": "대입제도 개편 공론화 결과 발표 · 교육부, 2018.08.03",
+        "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156286155",
+        "localFile": null,
+        "sha256": null
+      }
+    ],
+    "simulationCaseId": "citizen-admissions-2018"
+  },
+  {
+    "id": "citizen-a1r-2019",
+    "title": "America in One Room",
+    "country": "미국",
+    "date": "2019",
+    "participants": "등록 유권자 523명 · 대조군 844명 (개요 보고서)",
+    "fit": "질문별 숙의 전후 응답과 대조군, 후속 조사를 함께 비교할 수 있어 평가 설계를 참고하기 좋습니다.",
+    "result": "문항별 지지가 서로 다른 방향으로 바뀌었습니다. 아래는 공식 결과표의 실제 숙의 전후 지지율입니다.",
+    "type": "paired",
+    "metric": "지지 응답 6–10점 · 유효응답 비율(%)",
+    "rows": [
+      {
+        "label": "난민 수용 인원 축소 · Q2A",
+        "pre": 37.1,
+        "post": 21.9
+      },
+      {
+        "label": "숙련 노동 비자 확대 · Q2D",
+        "pre": 60.2,
+        "post": 80.3
+      },
+      {
+        "label": "DACA 유지 · Q2H",
+        "pre": 64.5,
+        "post": 79
+      }
+    ],
+    "note": "동일 프로젝트의 집계 전후 결과이며, 개인별 이동을 보여주는 자료는 아닙니다. 무응답은 별도 집계됩니다. 이 데모에서 대조군 효과를 새로 추정하지 않았습니다.",
+    "dataBoundary": "개인별 연결 응답·발언 자료는 아직 확보하지 않았습니다. 실행 화면에서는 명시적으로 설정한 가상 시민 관점을 추가·제외하며, 실제 참여자의 재현으로 표시하지 않습니다.",
+    "sources": [
+      {
+        "id": "citizen-a1r-results",
+        "title": "Stanford CDD · Participants Overall Issues Scale (2019.10.02), 1–3쪽",
+        "url": "https://drive.google.com/file/d/12kmVpQDtEF-oABizPvK0m4it4zOwYOUW/view",
+        "localFile": "citizen-a1r-2019-results.pdf",
+        "sha256": "d89883f91bf77d3c9f913f28935e6afb936c7a5cea6bdeeb9dffcaf4988514bb"
+      },
+      {
+        "id": "citizen-a1r-summary",
+        "title": "Stanford CDD · Executive Summary",
+        "url": "https://drive.google.com/file/d/1mxM_4B42obgsZ-h_gR7ypYYOcV7GFE6e/view",
+        "localFile": "citizen-a1r-2019-summary.pdf",
+        "sha256": "16c84a17f515292682613b9b63311283c9eea6c14790967a8b94b6ba5a466e80"
+      },
+      {
+        "id": "citizen-a1r-data-policy",
+        "title": "Stanford DDL · Data request policy",
+        "url": "https://deliberation.stanford.edu/tools-resources/data",
+        "localFile": null,
+        "sha256": null
+      }
+    ],
+    "simulationCaseId": "citizen-a1r-2019"
+  }
+]

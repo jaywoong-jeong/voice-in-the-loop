@@ -1,0 +1,215 @@
+{
+  "id": "us-repair-2023",
+  "title": "수리권: 소유권과 지식재산",
+  "subtitle": "Is There a Right to Repair?",
+  "date": "2023-07-18",
+  "time": "10:04–12:22",
+  "country": "미국",
+  "venue": "미 하원 법사위원회 소위원회",
+  "theme": "수리권·경쟁",
+  "color": "#705a91",
+  "agenda": "소비자·독립 수리업체의 수리 접근과 저작권·보안·경쟁의 관계를 검토한다.",
+  "rosterScope": "기록의 진술인 5명. 의원 질의 전체를 개별 인물로 재현하지 않습니다.",
+  "coverage": "정부 공식 전체 공청회 회의록",
+  "sources": [
+    {
+      "id": "repair-record",
+      "title": "미국 정부 공식 공청회 회의록",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53108/html/CHRG-118hhrg53108.htm",
+      "localFile": "repair-2023.txt",
+      "kind": "official_full_transcript",
+      "sha256": "1f938aa6bc8cb1c9d7bc1539cca01725c477f3835a747c048d4d8b53c072300e"
+    }
+  ],
+  "issues": [
+    {
+      "id": "access",
+      "title": "부품·매뉴얼·진단 정보의 수리 접근을 보장할까?"
+    },
+    {
+      "id": "copyright",
+      "title": "수리 목적의 소프트웨어 접근 장벽을 완화할까?"
+    },
+    {
+      "id": "security",
+      "title": "접근권과 함께 보안·책임 조건을 명시할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "scott-benavidez",
+      "name": "Scott Benavidez",
+      "role": "Automotive Service Association 회장·자동차 수리업체 운영자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "scott-benavidez-e1",
+          "sourceId": "repair-record",
+          "locator": "Statement of Scott Benavidez",
+          "text": "자동차 수리 현장의 정보·진단 접근과 독립 업체의 수행 가능성을 논의한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "paul-roberts",
+      "name": "Paul Roberts",
+      "role": "SecuRepairs.org 설립자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "paul-roberts-e1",
+          "sourceId": "repair-record",
+          "locator": "Statement of Paul Roberts",
+          "text": "보안 연구와 수리의 관계를 다루며 보안을 이유로 수리 접근을 일괄 제한하는 주장에 문제를 제기한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "kyle-wiens",
+      "name": "Kyle Wiens",
+      "role": "iFixit 공동창업자·CEO",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "kyle-wiens-e1",
+          "sourceId": "repair-record",
+          "locator": "Statement of Kyle Wiens",
+          "text": "소비자와 독립 수리업체의 부품·도구·정보 접근을 확대하고 수리 장벽을 줄일 필요를 제시한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "devlin-hartline",
+      "name": "Devlin Hartline",
+      "role": "Hudson Institute 법률 연구자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "devlin-hartline-e1",
+          "sourceId": "repair-record",
+          "locator": "Statement of Devlin Hartline",
+          "text": "저작권이 보장하는 저작물에 대한 권리와 기기 소유권을 구분하며 수리권 논의의 지식재산 쟁점을 제시한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "aaron-perzanowski",
+      "name": "Aaron Perzanowski",
+      "role": "미시간대 법학 교수",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "aaron-perzanowski-e1",
+          "sourceId": "repair-record",
+          "locator": "Statement of Aaron Perzanowski",
+          "text": "소유자의 수리 선택과 제조사 통제, 법적·기술적 수리 장벽을 다루며 수리권 보장을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "device-owner",
+      "name": "일반 기기 소유자 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "device-owner-assumption",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "기기 소유자가 비용과 수리 선택권을 중요하게 생각하며, 공식 수리와 독립 수리를 비교할 수 있는 정보를 요구하는 역할이다. 실제 고장 경험이나 가격 수치는 만들지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "us-witness-statements-questions",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "공식 회의록: 5명 진술인의 각 5분 진술, 의원별 질의, 12:22 산회. 이 데모의 응답 라운드는 압축 재구성.",
+    "stages": [
+      "진술인 입장 정리",
+      "진행자 질의·진술인 응답 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "no_vote_recorded",
+    "text": "해당 회의록은 질의 후 산회로 끝나며 최종 법안 표결이나 단일 합의문을 기록하지 않습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "5분 진술",
+      "actors": [
+        "scott-benavidez",
+        "paul-roberts",
+        "kyle-wiens",
+        "devlin-hartline",
+        "aaron-perzanowski"
+      ],
+      "sourceId": "repair-record",
+      "locator": "Statements 및 위원장 진행 안내",
+      "kind": "recorded"
+    },
+    {
+      "label": "의원 질의와 진술인 답변",
+      "actors": [],
+      "sourceId": "repair-record",
+      "locator": "Mr. Fitzgerald 질의 이후",
+      "kind": "recorded"
+    },
+    {
+      "label": "12:22 산회",
+      "actors": [],
+      "sourceId": "repair-record",
+      "locator": "마지막 Whereupon 구절",
+      "kind": "recorded"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 진술인 5명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "without-ip",
+      "name": "지식재산 진술인 제외",
+      "remove": [
+        "devlin-hartline"
+      ],
+      "add": []
+    },
+    {
+      "id": "with-owner",
+      "name": "기기 소유자 추가 (가정)",
+      "remove": [],
+      "add": [
+        "device-owner"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}

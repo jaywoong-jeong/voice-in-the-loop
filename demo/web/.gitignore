@@ -1,0 +1,5 @@
+.vercel
+
+# Public demo: local-only research artifacts
+src/features/
+dist-local/

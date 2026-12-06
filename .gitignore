@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+api_key/
+
+# Participant and restricted research data
+data/private/
+data/raw/
+data/interim/
+*.transcript.txt
+*.participant.json
+
+# Generated outputs and logs
+outputs/*
+!outputs/.gitkeep
+logs/
+*.log
+
+# Notebooks and OS files
+.ipynb_checkpoints/
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Demo app (Node)
+demo/**/node_modules/
+demo/**/dist/
+demo/**/dist-local/
+demo/**/.vite/
+
+# Real participant data used only in local demo runs
+demo/server/data/local-scenario.js
+demo/server/data/local-case-study.js
+
+.codex-build/

@@ -1,0 +1,9 @@
+.vercel
+
+# Local research server store and build scratch (not public)
+server/
+.codex-build/
+.fidelity-cache/
+
+# Local intermediate fidelity extracts
+/data/fidelity/

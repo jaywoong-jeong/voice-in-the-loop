@@ -1,0 +1,183 @@
+{
+  "id": "kr-ai-2024",
+  "title": "AI 기본법: 진흥과 권리 보호",
+  "subtitle": "국회 인공지능 관련 법률안 공청회",
+  "date": "2024-09-24",
+  "time": "14:00–16:00",
+  "country": "대한민국",
+  "venue": "국회 과학기술정보방송통신위원회",
+  "theme": "AI 거버넌스",
+  "color": "#17624f",
+  "agenda": "인공지능 관련 9개 법률안의 산업진흥, 고위험 AI 의무, 감독체계에 관한 의견을 듣는다.",
+  "rosterScope": "오후 AI 법안 공청회 진술인 4명. 질의 의원 전체를 개별 모델링하지 않습니다.",
+  "coverage": "서면 진술자료 확보 · 전체 질의응답 회의록은 이 데이터셋에 없음",
+  "sources": [
+    {
+      "id": "kr-2024-booklet",
+      "title": "국회 과방위 AI·디지털포용 공청회 자료집 (공식 문서의 시민단체 보관본)",
+      "url": "https://idr.jinbo.net/wordpress/wp-content/uploads/2024/09/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B3%BC_%EB%94%94%EC%A7%80%ED%84%B8_%ED%8F%AC%EC%9A%A9_%EA%B4%80%EB%A0%A8_%EB%B2%95%EB%A5%A0%EC%95%88_%EA%B3%B5%EC%B2%AD%ED%9A%8C_%EC%9E%90%EB%A3%8C.pdf",
+      "localFile": "korea-ai-2024.pdf",
+      "kind": "parliamentary_booklet_mirror",
+      "sha256": "6be8b1d70e452ab08de4e36cb5c0ddef5a5c8b91e38e600b13ede3375305440b"
+    }
+  ],
+  "issues": [
+    {
+      "id": "high-risk",
+      "title": "고위험 AI에 구속력 있는 의무를 명시할까?"
+    },
+    {
+      "id": "oversight",
+      "title": "독립적인 AI 감독체계를 둘까?"
+    },
+    {
+      "id": "innovation",
+      "title": "산업지원·인재육성 조항을 포함할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "ko-hwankyung",
+      "name": "고환경",
+      "role": "법무법인 광장 파트너 변호사",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "ko-hwankyung-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 35–46쪽 / PDF 39–50쪽",
+          "text": "산업 현황을 반영한 진흥 중심 기본법, 비례적 최소 규제와 자율 규제, 신속한 거버넌스·안전연구소 근거 및 국제 정합성을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "bae-kyunghoon",
+      "name": "배경훈",
+      "role": "LG AI 연구원장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "bae-kyunghoon-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 49–54쪽 / PDF 53–58쪽",
+          "text": "AI의 생산성과 국가경쟁력 기여를 강조한다. 기술 자체보다 오남용을 규율하고 기업의 자율적 신뢰성 노력과 혁신 생태계를 지원하는 접근을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "yoo-seungik",
+      "name": "유승익",
+      "role": "한동대 연구교수·참여연대 사법감시센터 부소장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "yoo-seungik-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 57–80쪽 / PDF 61–84쪽",
+          "text": "진흥과 규제를 양자택일로 보는 접근을 비판한다. 위험도별 의무, 기본권과 구제, 독립성 있는 감독 거버넌스의 필요성을 제시한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "choi-kyungjin",
+      "name": "최경진",
+      "role": "가천대 교수·한국인공지능법학회 회장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "choi-kyungjin-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 83쪽 이후 / PDF 87쪽 이후",
+          "text": "혁신 촉진과 인간의 기본적 가치 보장을 양립시키는 합리적 기본법이 필요하다고 본다. 신뢰를 기반으로 혁신이 지속되는 법제 환경을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "affected-user",
+      "name": "AI 영향 이용자 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "affected-user-assumption",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "AI 서비스의 영향을 받는 이용자가 설명·이의제기·구제 절차의 명확성을 요구하는 역할을 추가한다. 개인의 실제 피해 경험은 설정하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "kr-parliament-written-panel",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "자료집 1–2쪽: 오후 2시간 세션과 4명 진술인 명단. 본문 진술서 순서를 사용.",
+    "stages": [
+      "진술인 의견 진술",
+      "위원 질의·진술인 답변 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "not_recorded",
+    "text": "확보한 자료는 진술서입니다. 당일 최종 합의·의결 결과는 이 자료만으로 확인할 수 없습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "의견 진술 자료",
+      "actors": [
+        "ko-hwankyung",
+        "bae-kyunghoon",
+        "yoo-seungik",
+        "choi-kyungjin"
+      ],
+      "sourceId": "kr-2024-booklet",
+      "locator": "차례 및 진술인 명단",
+      "kind": "document_order"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 진술인 4명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "without-rights",
+      "name": "권리·감독 진술인 제외",
+      "remove": [
+        "yoo-seungik"
+      ],
+      "add": []
+    },
+    {
+      "id": "with-user",
+      "name": "이용자 관점 추가 (가정)",
+      "remove": [],
+      "add": [
+        "affected-user"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}

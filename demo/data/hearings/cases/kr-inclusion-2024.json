@@ -1,0 +1,172 @@
+{
+  "id": "kr-inclusion-2024",
+  "title": "디지털포용: 교육과 접근권",
+  "subtitle": "국회 디지털포용 관련 법률안 공청회",
+  "date": "2024-09-24",
+  "time": "10:00–12:00",
+  "country": "대한민국",
+  "venue": "국회 과학기술정보방송통신위원회",
+  "theme": "디지털 접근성",
+  "color": "#496792",
+  "agenda": "디지털포용법안과 디지털포용 증진법안의 정의, 디지털 취약계층 지원, 접근성·역량 교육을 검토한다.",
+  "rosterScope": "오전 디지털포용 세션 진술인 2명. 오후 AI 세션과 구분합니다.",
+  "coverage": "서면 진술자료 확보 · 질의응답 전체 회의록 미포함",
+  "sources": [
+    {
+      "id": "kr-2024-booklet",
+      "title": "국회 과방위 AI·디지털포용 공청회 자료집 (공식 문서의 시민단체 보관본)",
+      "url": "https://idr.jinbo.net/wordpress/wp-content/uploads/2024/09/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B3%BC_%EB%94%94%EC%A7%80%ED%84%B8_%ED%8F%AC%EC%9A%A9_%EA%B4%80%EB%A0%A8_%EB%B2%95%EB%A5%A0%EC%95%88_%EA%B3%B5%EC%B2%AD%ED%9A%8C_%EC%9E%90%EB%A3%8C.pdf",
+      "localFile": "korea-ai-2024.pdf",
+      "kind": "parliamentary_booklet_mirror",
+      "sha256": "6be8b1d70e452ab08de4e36cb5c0ddef5a5c8b91e38e600b13ede3375305440b"
+    }
+  ],
+  "issues": [
+    {
+      "id": "structural-access",
+      "title": "배제를 줄이는 구조적 접근성 의무를 명시할까?"
+    },
+    {
+      "id": "literacy",
+      "title": "전 국민의 디지털 역량 교육을 지원할까?"
+    },
+    {
+      "id": "definitions",
+      "title": "포용·취약계층의 정의를 구체화할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "shin-minsoo",
+      "name": "신민수",
+      "role": "한양대 경영학부 교수",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "shin-minsoo-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 5–22쪽 / PDF 9–26쪽",
+          "text": "디지털격차를 사회구조적으로 해결할 필요를 제시한다. 기존 법체계와의 정합성, 포용의 정의, 역량 교육과 제품·서비스 접근성 조항을 검토한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "choi-moonjung",
+      "name": "최문정",
+      "role": "KAIST 과학기술정책대학원 교수",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "choi-moonjung-e1",
+          "sourceId": "kr-2024-booklet",
+          "locator": "인쇄면 25–32쪽 / PDF 29–36쪽",
+          "text": "디지털 기술 접근·활용을 존엄과 권리의 문제로 다룬다. 고령자의 학습 기회와 장애 유형별 키오스크 접근성을 지적하고, 구조적 배제를 드러내는 구체적인 법률 정의를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "service-operator",
+      "name": "소규모 서비스 운영자 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "service-operator-assumption",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "소규모 사업자가 접근성 개선을 이행할 비용·일정·기술지원의 명확성을 요구하는 역할이다. 실제 공청회 발언이나 실측 비용을 주장하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "offline-user",
+      "name": "비디지털 서비스 이용자 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "offline-user-assumption",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "디지털 교육 확대와 별개로 대면·비디지털 접근 경로를 유지해 달라고 요구하는 역할이다. 실제 개인의 경험을 만들지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "kr-parliament-written-panel",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "자료집 1–2쪽: 오전 2시간 세션과 진술인 2명. 오후 AI 세션의 인물을 자동 합치지 않음.",
+    "stages": [
+      "의견 진술",
+      "질의·응답 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "not_recorded",
+    "text": "자료집에서 진술 내용은 확인되지만 이 세션의 최종 합의나 의결은 확인되지 않습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "오전 진술 순서",
+      "actors": [
+        "shin-minsoo",
+        "choi-moonjung"
+      ],
+      "sourceId": "kr-2024-booklet",
+      "locator": "인쇄면 1–2쪽",
+      "kind": "document_order"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 진술인 2명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "without-access",
+      "name": "접근권 진술인 제외",
+      "remove": [
+        "choi-moonjung"
+      ],
+      "add": []
+    },
+    {
+      "id": "with-operator",
+      "name": "현장 운영 관점 추가 (가정)",
+      "remove": [],
+      "add": [
+        "service-operator"
+      ]
+    },
+    {
+      "id": "with-offline",
+      "name": "비디지털 경로 관점 추가 (가정)",
+      "remove": [],
+      "add": [
+        "offline-user"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}

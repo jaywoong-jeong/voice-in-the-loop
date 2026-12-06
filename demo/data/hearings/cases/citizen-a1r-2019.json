@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-04-citizen-views-v1",
+  "id": "citizen-a1r-2019",
+  "category": "citizen",
+  "title": "America in One Room",
+  "subtitle": "공개 의제를 사용하는 가상 시민 관점 패널",
+  "date": "2019-10-02",
+  "country": "미국",
+  "venue": "실제 공론화 기록을 참고한 로컬 모델 실험",
+  "theme": "이민과 시민 숙의",
+  "agenda": "America in One Room의 공개 이민 문항 중 난민 수용 축소, 숙련 노동 비자 확대, DACA 유지의 조건과 이견을 논의한다.",
+  "color": "#555555",
+  "recordId": "citizen-a1r-2019",
+  "rosterScope": "원 패널은 실험자가 설정한 관점 4개다. 당시 참여자 표본이나 개인별 응답의 재현이 아니다.",
+  "coverage": "실제 공개 집계 결과 확보 · 개인별 연결 응답 및 토론 기록 미확보 · 가상 관점으로 모델 실행",
+  "simulationBasis": {
+    "type": "hypothetical-citizen-perspectives",
+    "humanReplicationValidated": false,
+    "aggregateComparable": false,
+    "note": "실제 조사 집계는 참고 기록으로만 제시한다. 모델 검토의견의 분류 빈도는 시민 지지율과 같은 측정값이 아니다. 관점 4개를 실제 시민 수로 환산하지 않는다."
+  },
+  "sources": [
+    {
+      "id": "citizen-a1r-results",
+      "title": "Stanford CDD · Participants Overall Issues Scale (2019.10.02), 1–3쪽",
+      "url": "https://drive.google.com/file/d/12kmVpQDtEF-oABizPvK0m4it4zOwYOUW/view",
+      "localFile": "citizen-a1r-2019-results.pdf",
+      "sha256": "d89883f91bf77d3c9f913f28935e6afb936c7a5cea6bdeeb9dffcaf4988514bb",
+      "kind": "public_aggregate_record"
+    },
+    {
+      "id": "citizen-a1r-summary",
+      "title": "Stanford CDD · Executive Summary",
+      "url": "https://drive.google.com/file/d/1mxM_4B42obgsZ-h_gR7ypYYOcV7GFE6e/view",
+      "localFile": "citizen-a1r-2019-summary.pdf",
+      "sha256": "16c84a17f515292682613b9b63311283c9eea6c14790967a8b94b6ba5a466e80",
+      "kind": "public_aggregate_record"
+    },
+    {
+      "id": "citizen-a1r-data-policy",
+      "title": "Stanford DDL · Data request policy",
+      "url": "https://deliberation.stanford.edu/tools-resources/data",
+      "localFile": null,
+      "sha256": null,
+      "kind": "public_aggregate_record"
+    }
+  ],
+  "issues": [
+    {
+      "id": "refugee-reduction",
+      "title": "난민 수용 인원을 줄일까?"
+    },
+    {
+      "id": "skilled-visas",
+      "title": "숙련 노동 비자를 확대할까?"
+    },
+    {
+      "id": "daca",
+      "title": "DACA를 유지할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "citizen-a1r-2019-capacity",
+      "name": "정착 여건 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-capacity-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "난민 수용 정책에서 주거·교육·행정 서비스의 준비와 지원 재원을 확인하는 가상 관점이다. 특정 인원이나 재정 수치를 만들지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-a1r-2019-protection",
+      "name": "인도적 보호 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-protection-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "보호가 필요한 사람의 권리와 난민 수용 축소의 영향을 중시하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-a1r-2019-labour",
+      "name": "노동 수요 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-labour-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "숙련 노동 비자 확대와 지역의 인력 수요, 기존 노동자에 대한 지원을 함께 검토하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-a1r-2019-stability",
+      "name": "법적 안정성 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-stability-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "DACA 유지 여부에서 당사자의 예측 가능성과 공정한 심사·구제 절차를 중시하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-a1r-2019-local-services",
+      "name": "지역 서비스 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-local-services-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "정착 지원의 행정 여건과 중앙·지역의 책임 배분을 검토하는 추가 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-a1r-2019-long-term",
+      "name": "장기 거주 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-a1r-2019-long-term-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "장기 거주자의 가족·지역 관계와 체류 지위 변화의 영향을 검토하는 추가 가상 관점이다. 실존 이민자를 재현하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "citizen-perspective-panel",
+    "version": "citizen-views-v1",
+    "sourceRules": "공개 공론화의 의제만 사용한다. 실제 시민의 발언·인물·개인별 선호는 입력하지 않았다. 실제 집계 결과와 최종 권고는 모델 입력에서 제외한다.",
+    "stages": [
+      "관점 가정",
+      "질의 교환 (모델 생성)",
+      "검토의견서 (모델 생성)"
+    ],
+    "defaultRounds": 1,
+    "simulationRules": "명시한 가상 관점을 유지하면서 서로 확인할 질문을 생성하고, 포함된 관점에 근거한 검토의견서를 작성한다. 실제 숙의 절차·시간·설득 효과를 재현하지 않는다.",
+    "order": "설정된 관점 순서를 유지하며 추가 관점은 뒤에 배치",
+    "budget": "동일 라운드와 역할별 출력 상한 사용; 구성에 따라 총 발언량은 달라짐"
+  },
+  "historicalOutcome": {
+    "status": "aggregate_only",
+    "text": "문항별 지지가 서로 다른 방향으로 바뀌었습니다. 아래는 공식 결과표의 실제 숙의 전후 지지율입니다. 이 집계는 실제 조사 결과이며, 아래 가상 관점 패널의 모델 의견서와 정확도를 계산하지 않습니다."
+  },
+  "historicalTimeline": [],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 가상 관점 4개",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "add-citizen-a1r-2019-local-services",
+      "name": "지역 서비스 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-a1r-2019-local-services"
+      ]
+    },
+    {
+      "id": "add-citizen-a1r-2019-long-term",
+      "name": "장기 거주 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-a1r-2019-long-term"
+      ]
+    }
+  ]
+}

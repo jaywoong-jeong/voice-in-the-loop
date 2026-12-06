@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-04-citizen-views-v1",
+  "id": "citizen-shinkori-2017",
+  "category": "citizen",
+  "title": "신고리 5·6호기 공론화",
+  "subtitle": "공개 의제를 사용하는 가상 시민 관점 패널",
+  "date": "2017-10-20",
+  "country": "대한민국",
+  "venue": "실제 공론화 기록을 참고한 로컬 모델 실험",
+  "theme": "원전과 에너지 정책",
+  "agenda": "신고리 5·6호기의 건설 재개 여부와 안전 검토, 장기 에너지 전환 조건을 논의한다.",
+  "color": "#555555",
+  "recordId": "citizen-shinkori-2017",
+  "rosterScope": "원 패널은 실험자가 설정한 관점 4개다. 당시 참여자 표본이나 개인별 응답의 재현이 아니다.",
+  "coverage": "실제 공개 집계 결과 확보 · 개인별 연결 응답 및 토론 기록 미확보 · 가상 관점으로 모델 실행",
+  "simulationBasis": {
+    "type": "hypothetical-citizen-perspectives",
+    "humanReplicationValidated": false,
+    "aggregateComparable": false,
+    "note": "실제 조사 집계는 참고 기록으로만 제시한다. 모델 검토의견의 분류 빈도는 시민 지지율과 같은 측정값이 아니다. 관점 4개를 실제 시민 수로 환산하지 않는다."
+  },
+  "sources": [
+    {
+      "id": "citizen-shinkori-report",
+      "title": "공론화위원회 시민참여형조사 보고서 발표문, 2017.10.20",
+      "url": "https://www.opm.go.kr/opm/news/press-release.do?articleNo=148418&attachNo=119839&mode=download",
+      "localFile": "citizen-shinkori-2017.pdf",
+      "sha256": "f30c0995c409b6ea4ac8373cee0f8b7777d911beb433589df08cfbead1429579",
+      "kind": "public_aggregate_record"
+    }
+  ],
+  "issues": [
+    {
+      "id": "resume-construction",
+      "title": "건설 재개를 권고할까?"
+    },
+    {
+      "id": "independent-safety",
+      "title": "독립적인 안전 검토를 재개의 조건으로 둘까?"
+    },
+    {
+      "id": "energy-transition",
+      "title": "장기 에너지 전환 계획을 함께 마련할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "citizen-shinkori-2017-safety",
+      "name": "안전 우선 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-safety-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "안전 검토가 불충분하면 건설 재개를 보류하고 독립 검증과 사고 대응 조건을 먼저 확인하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-shinkori-2017-cost",
+      "name": "비용·계약 검토 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-cost-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "이미 집행한 비용과 중단·재개 각각의 추가 부담을 비교하고 판단 근거의 공개를 요구하는 가상 관점이다. 금액을 새로 만들지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-shinkori-2017-supply",
+      "name": "전력 공급 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-supply-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "안정적인 전력 공급과 대체 수단의 실현 가능성을 확인한 뒤 건설 재개를 검토하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-shinkori-2017-transition",
+      "name": "장기 전환 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-transition-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "두 호기의 건설 결정과 장기 발전원 전환 방향을 구분하고 기후·폐기물·전환 계획을 함께 검토하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-shinkori-2017-workers",
+      "name": "현장 노동 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-workers-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "건설 중단 또는 재개에 따른 일자리 전환과 노동 안전 지원을 요구하는 추가 가상 관점이다. 실제 노동자의 경험을 주장하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-shinkori-2017-neighbours",
+      "name": "인근 생활권 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-shinkori-2017-neighbours-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "지역의 정보 접근과 비상 대응, 결정 이후의 지속적인 참여를 요구하는 추가 가상 관점이다. 실제 주민이나 피해 기록을 재현하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "citizen-perspective-panel",
+    "version": "citizen-views-v1",
+    "sourceRules": "공개 공론화의 의제만 사용한다. 실제 시민의 발언·인물·개인별 선호는 입력하지 않았다. 실제 집계 결과와 최종 권고는 모델 입력에서 제외한다.",
+    "stages": [
+      "관점 가정",
+      "질의 교환 (모델 생성)",
+      "검토의견서 (모델 생성)"
+    ],
+    "defaultRounds": 1,
+    "simulationRules": "명시한 가상 관점을 유지하면서 서로 확인할 질문을 생성하고, 포함된 관점에 근거한 검토의견서를 작성한다. 실제 숙의 절차·시간·설득 효과를 재현하지 않는다.",
+    "order": "설정된 관점 순서를 유지하며 추가 관점은 뒤에 배치",
+    "budget": "동일 라운드와 역할별 출력 상한 사용; 구성에 따라 총 발언량은 달라짐"
+  },
+  "historicalOutcome": {
+    "status": "aggregate_only",
+    "text": "최종 선택은 건설 재개 59.5%, 중단 40.5%. 위원회는 건설 재개를 권고했습니다. 이 집계는 실제 조사 결과이며, 아래 가상 관점 패널의 모델 의견서와 정확도를 계산하지 않습니다."
+  },
+  "historicalTimeline": [],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 가상 관점 4개",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "add-citizen-shinkori-2017-workers",
+      "name": "현장 노동 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-shinkori-2017-workers"
+      ]
+    },
+    {
+      "id": "add-citizen-shinkori-2017-neighbours",
+      "name": "인근 생활권 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-shinkori-2017-neighbours"
+      ]
+    }
+  ]
+}

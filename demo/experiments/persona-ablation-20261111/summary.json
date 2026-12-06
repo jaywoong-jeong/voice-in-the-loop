@@ -1,0 +1,1237 @@
+{
+  "generatedAt": "2026-11-11T07:03:55.689Z",
+  "protocol": "persona-factorial-probe-v1",
+  "model": {
+    "provider": "ollama",
+    "name": "qwen3-vl:4b-instruct",
+    "digest": "ee4b975b58c17ce268cd19d40db35d5edc64603035d2ffc1fee1968eb0947f7b"
+  },
+  "profileHash": "202fd6cd9fab7dd767c07c50d430d717bb2a09b15c4c739a0dfa951df2662f46",
+  "planned": 108,
+  "completed": 108,
+  "reused": 4,
+  "errors": [],
+  "historicalNameFlags": [],
+  "totals": {
+    "role": {
+      "completed": 27,
+      "views": 117,
+      "decisions": 81,
+      "unsupportedViews": 6,
+      "knownViews": 81,
+      "citedViews": 0,
+      "unsupportedKnownViews": 2,
+      "knownDecisions": 52,
+      "citedDecisions": 0
+    },
+    "nemotron": {
+      "completed": 27,
+      "views": 117,
+      "decisions": 81,
+      "unsupportedViews": 6,
+      "knownViews": 101,
+      "citedViews": 0,
+      "unsupportedKnownViews": 6,
+      "knownDecisions": 64,
+      "citedDecisions": 0
+    },
+    "notes": {
+      "completed": 27,
+      "views": 117,
+      "decisions": 81,
+      "unsupportedViews": 6,
+      "knownViews": 109,
+      "citedViews": 109,
+      "unsupportedKnownViews": 0,
+      "knownDecisions": 72,
+      "citedDecisions": 66
+    },
+    "notes-nemotron": {
+      "completed": 27,
+      "views": 117,
+      "decisions": 81,
+      "unsupportedViews": 6,
+      "knownViews": 104,
+      "citedViews": 110,
+      "unsupportedKnownViews": 0,
+      "knownDecisions": 70,
+      "citedDecisions": 68
+    }
+  },
+  "pairTotals": {
+    "role→nemotron": {
+      "pairs": 27,
+      "viewIssueChanges": 13,
+      "viewPositionChanges": 47,
+      "decisionChanges": 28
+    },
+    "role→notes": {
+      "pairs": 27,
+      "viewIssueChanges": 56,
+      "viewPositionChanges": 77,
+      "decisionChanges": 51
+    },
+    "nemotron→notes-nemotron": {
+      "pairs": 27,
+      "viewIssueChanges": 54,
+      "viewPositionChanges": 44,
+      "decisionChanges": 29
+    },
+    "notes→notes-nemotron": {
+      "pairs": 27,
+      "viewIssueChanges": 20,
+      "viewPositionChanges": 33,
+      "decisionChanges": 24
+    }
+  },
+  "countryTotals": {
+    "미국": {
+      "cases": 4,
+      "roleToNemotron": {
+        "changes": 8,
+        "decisions": 36
+      },
+      "notesToNotesNemotron": {
+        "changes": 6,
+        "decisions": 36
+      }
+    },
+    "대한민국": {
+      "cases": 5,
+      "roleToNemotron": {
+        "changes": 20,
+        "decisions": 45
+      },
+      "notesToNotesNemotron": {
+        "changes": 18,
+        "decisions": 45
+      }
+    }
+  },
+  "perCase": [
+    {
+      "caseId": "citizen-a1r-2019",
+      "title": "America in One Room",
+      "country": "미국",
+      "category": "citizen",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 2,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 0,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "title": "대입제도 개편 공론화",
+      "country": "대한민국",
+      "category": "citizen",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 3,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 1,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "title": "신고리 5·6호기 공론화",
+      "country": "대한민국",
+      "category": "citizen",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 3,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 6,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "title": "AI 기본법: 진흥과 권리 보호",
+      "country": "대한민국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 6,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 8,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "title": "디지털포용: 교육과 접근권",
+      "country": "대한민국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 2,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 3,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "title": "사회적경제: 누구의 기본법인가",
+      "country": "대한민국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 6,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 0,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "us-ai-2023",
+      "title": "AI 감독과 안전 기준",
+      "country": "미국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 0,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 0,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "us-repair-2023",
+      "title": "수리권: 소유권과 지식재산",
+      "country": "미국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 0,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 3,
+        "decisions": 9
+      }
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "title": "공연 티켓과 시장 지배력",
+      "country": "미국",
+      "category": "hearing",
+      "roleToNemotron": {
+        "pairs": 3,
+        "changes": 6,
+        "decisions": 9
+      },
+      "notesToNotesNemotron": {
+        "pairs": 3,
+        "changes": 3,
+        "decisions": 9
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 3,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 1,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "citizen-a1r-2019",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 0,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-admissions-2018",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "citizen-shinkori-2017",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 3,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 1,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 4,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 1,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 2,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-ai-2024",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 4,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 1
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-inclusion-2024",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 1,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 7,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 7,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 2,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "kr-social-economy-2014",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-ai-2023",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 1,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 2,
+      "viewPositionChanges": 1,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-repair-2023",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 5,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 101,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 1,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 101,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 6,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 101,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 202,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 202,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 202,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 0,
+      "decisionChanges": 0
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "nemotron",
+      "viewIssueChanges": 4,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 303,
+      "left": "role",
+      "right": "notes",
+      "viewIssueChanges": 3,
+      "viewPositionChanges": 6,
+      "decisionChanges": 3
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 303,
+      "left": "nemotron",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 6,
+      "viewPositionChanges": 2,
+      "decisionChanges": 2
+    },
+    {
+      "caseId": "us-tickets-2023",
+      "seed": 303,
+      "left": "notes",
+      "right": "notes-nemotron",
+      "viewIssueChanges": 0,
+      "viewPositionChanges": 5,
+      "decisionChanges": 3
+    }
+  ],
+  "limitations": [
+    "A one-call profile probe, not the earlier sequential hearing engine or a reproduction score.",
+    "Nemotron records are synthetic; the fixed sample comes from a Seoul election workbench and is not representative of hearing participants.",
+    "For US hearings, Korean backgrounds are an explicit cross-country transfer stress test.",
+    "The source-on condition uses the current curator paraphrases; this is not held-out validation against hearing transcripts."
+  ]
+}

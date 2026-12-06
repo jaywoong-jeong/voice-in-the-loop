@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "buildCommand": "cd web && npm ci && npm run build",
+  "outputDirectory": "web/dist",
+  "rewrites": [{ "source": "/((?!data/|fonts/|assets/).*)", "destination": "/index.html" }]
+}

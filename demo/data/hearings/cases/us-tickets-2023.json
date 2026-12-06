@@ -1,0 +1,226 @@
+{
+  "id": "us-tickets-2023",
+  "title": "공연 티켓과 시장 지배력",
+  "subtitle": "That's the Ticket: Promoting Competition and Protecting Consumers in Live Entertainment",
+  "date": "2023-01-24",
+  "time": "10:04 개회",
+  "country": "미국",
+  "venue": "미 상원 법사위원회",
+  "theme": "공연·티켓 시장",
+  "color": "#705a91",
+  "agenda": "공연 티켓 시장의 경쟁, 플랫폼 결합, 수수료와 소비자·아티스트의 선택권을 검토한다.",
+  "rosterScope": "공식 회의록의 진술인 6명. 의원 질의 전체를 개별 인물로 재현하지 않습니다.",
+  "coverage": "정부 공식 진술·질의응답 회의록",
+  "sources": [
+    {
+      "id": "us-tickets-record",
+      "title": "That's the Ticket: Promoting Competition and Protecting Consumers in Live Entertainment · 미국 정부 공식 회의록",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52250/html/CHRG-118shrg52250.htm",
+      "localFile": "tickets-2023.txt",
+      "kind": "official_full_transcript",
+      "sha256": "fbc278b787425baca6297fbae9f3db0b1d1978bb54f91e401163e72e5b05301a"
+    }
+  ],
+  "issues": [
+    {
+      "id": "separation",
+      "title": "공연 기획과 발권의 구조적 분리를 검토할까?"
+    },
+    {
+      "id": "fee-transparency",
+      "title": "구매 초기 총가격과 수수료 내역을 공개할까?"
+    },
+    {
+      "id": "choice",
+      "title": "공연장·아티스트의 발권 업체 선택권을 넓힐까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "joe-berchtold",
+      "name": "Joe Berchtold",
+      "role": "Live Nation 사장·CFO",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "joe-berchtold-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Joe Berchtold, 인쇄면 8–9쪽",
+          "text": "경쟁이 존재한다고 주장하며 서비스 개선 투자를 강조한다. 봇·사기성 재판매 단속과 구매 초기 총액 표시를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "jack-groetzinger",
+      "name": "Jack Groetzinger",
+      "role": "SeatGeek 공동창업자·CEO",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "jack-groetzinger-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Jack Groetzinger, 인쇄면 9–11쪽",
+          "text": "공연 기획·공연장·발권의 결합이 경쟁을 제한한다고 주장하고 Live Nation과 Ticketmaster의 분리를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "jerry-mickelson",
+      "name": "Jerry Mickelson",
+      "role": "JAM Productions CEO·독립 공연 기획자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "jerry-mickelson-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Jerry Mickelson, 인쇄면 11–13쪽",
+          "text": "수직 결합으로 독립 기획자가 경쟁하기 어려워진 현장을 설명한다. 공연 기획·공연장·발권의 결합이 비용과 선택을 제한한다고 주장한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "sal-nuzzo",
+      "name": "Sal Nuzzo",
+      "role": "James Madison Institute 수석 부회장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "sal-nuzzo-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Sal Nuzzo, 인쇄면 13–14쪽",
+          "text": "소비자의 선택과 티켓 재판매의 시장 경쟁을 중시한다. 독점적인 지위와 배타적 관행으로 소비자 피해와 혁신 저하가 발생한다고 주장한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "kathleen-bradish",
+      "name": "Kathleen Bradish",
+      "role": "American Antitrust Institute 법률옹호 부회장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "kathleen-bradish-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Kathleen Bradish, 인쇄면 14–16쪽",
+          "text": "행태적 시정조치의 한계를 지적하며 발권·공연 기획 분리를 포함하는 구조적 조치와 반독점 집행·입법, 투명성 규칙을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "clyde-lawrence",
+      "name": "Clyde Lawrence",
+      "role": "밴드 Lawrence 싱어송라이터",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "clyde-lawrence-e1",
+          "sourceId": "us-tickets-record",
+          "locator": "Statement of Clyde Lawrence, 인쇄면 16–18쪽",
+          "text": "공연 현장에서 기획·공연장·발권이 결합한 비용 구조와 아티스트의 협상력 부족을 설명한다. 수수료와 비용 항목의 불투명성, 아티스트의 결정권 부족을 문제 삼는다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "concertgoer",
+      "name": "공연 관객 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "concertgoer-e1",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "결제 이전에 총가격과 환불·양도 조건을 확인할 수 있어야 한다는 관점을 가정한다. 실제 구매나 취소 경험은 만들지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "us-witness-statements-questions",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "공식 회의록: 6명 진술인의 각 5분 모두 진술 후 의원 질의. 소개와 실제 진술 순서를 유지한다. 추가하는 관객은 역사적 증인이 아닌 명시적 가정이다.",
+    "stages": [
+      "진술인 입장 정리",
+      "진행자 질의·진술인 응답 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "no_vote_recorded",
+    "text": "확보한 회의록에는 진술·질의 후 산회가 기록되어 있습니다. 해당 청문회에서 단일 합의나 법안 표결이 이뤄졌다고 제시하지 않습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "진술인별 의견 진술",
+      "actors": [
+        "joe-berchtold",
+        "jack-groetzinger",
+        "jerry-mickelson",
+        "sal-nuzzo",
+        "kathleen-bradish",
+        "clyde-lawrence"
+      ],
+      "sourceId": "us-tickets-record",
+      "locator": "Witness introductions 및 각 Statement",
+      "kind": "recorded"
+    },
+    {
+      "label": "의원 질의와 답변",
+      "actors": [],
+      "sourceId": "us-tickets-record",
+      "locator": "진술 이후의 질의응답 본문",
+      "kind": "recorded"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 진술인 6명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "without-artist",
+      "name": "아티스트 진술인 제외",
+      "remove": [
+        "clyde-lawrence"
+      ],
+      "add": []
+    },
+    {
+      "id": "with-concertgoer",
+      "name": "공연 관객 추가 (가정)",
+      "remove": [],
+      "add": [
+        "concertgoer"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}

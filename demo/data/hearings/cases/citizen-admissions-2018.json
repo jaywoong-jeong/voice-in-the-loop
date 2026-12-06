@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-04-citizen-views-v1",
+  "id": "citizen-admissions-2018",
+  "category": "citizen",
+  "title": "대입제도 개편 공론화",
+  "subtitle": "공개 의제를 사용하는 가상 시민 관점 패널",
+  "date": "2018-08-03",
+  "country": "대한민국",
+  "venue": "실제 공론화 기록을 참고한 로컬 모델 실험",
+  "theme": "대입과 교육 기회",
+  "agenda": "대입제도 개편에서 수능 중심 전형의 확대, 평가 방식, 교육 기회의 격차를 논의한다. 아래 세 쟁점은 데모의 검토 항목이며 당시 네 의제를 대체하는 투표지가 아니다.",
+  "color": "#555555",
+  "recordId": "citizen-admissions-2018",
+  "rosterScope": "원 패널은 실험자가 설정한 관점 4개다. 당시 참여자 표본이나 개인별 응답의 재현이 아니다.",
+  "coverage": "실제 공개 집계 결과 확보 · 개인별 연결 응답 및 토론 기록 미확보 · 가상 관점으로 모델 실행",
+  "simulationBasis": {
+    "type": "hypothetical-citizen-perspectives",
+    "humanReplicationValidated": false,
+    "aggregateComparable": false,
+    "note": "실제 조사 집계는 참고 기록으로만 제시한다. 모델 검토의견의 분류 빈도는 시민 지지율과 같은 측정값이 아니다. 관점 4개를 실제 시민 수로 환산하지 않는다."
+  },
+  "sources": [
+    {
+      "id": "citizen-admissions-briefing",
+      "title": "대입제도 개편 공론화 결과 발표 · 교육부, 2018.08.03",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156286155",
+      "localFile": null,
+      "sha256": null,
+      "kind": "public_aggregate_record"
+    }
+  ],
+  "issues": [
+    {
+      "id": "exam-share",
+      "title": "수능 중심 전형의 비중을 높일까?"
+    },
+    {
+      "id": "absolute-grading",
+      "title": "절대평가 확대를 권고할까?"
+    },
+    {
+      "id": "opportunity-support",
+      "title": "지역·소득별 교육 기회 지원을 개편 조건에 포함할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "citizen-admissions-2018-consistency",
+      "name": "평가 일관성 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-consistency-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "평가 기준의 일관성과 검증 가능성을 중시하며 수능 중심 전형 확대의 장단점을 확인하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-admissions-2018-school",
+      "name": "학교 교육 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-school-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "학교 수업과 다양한 학습 경험이 평가에 반영되는지를 중시하고 시험 비중 확대가 교육에 주는 영향을 묻는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-admissions-2018-cost",
+      "name": "교육비 부담 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-cost-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "평가 방식별 사교육 부담과 준비 비용을 비교하고 소득에 따른 기회 차이를 줄이는 지원을 요구하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-admissions-2018-predictability",
+      "name": "준비의 예측 가능성 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-predictability-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "전형 변화의 사전 안내와 충분한 준비 기간, 학생이 이해할 수 있는 평가 절차를 요구하는 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-admissions-2018-region",
+      "name": "지역 기회 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-region-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "지역에 따른 교육 자원과 전형 정보의 차이를 검토하고 지역별 접근 지원을 요구하는 추가 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    },
+    {
+      "id": "citizen-admissions-2018-diversity",
+      "name": "선발 다양성 관점 (가정)",
+      "role": "가상 시민 관점 · 실제 응답자 아님",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "citizen-admissions-2018-diversity-assumption",
+          "sourceId": "scenario-input",
+          "locator": "실험자가 명시한 관점 가정",
+          "text": "단일 평가로 놓치는 역량과 전형의 다양성을 검토하되 평가 근거와 이의 제기 절차를 요구하는 추가 가상 관점이다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "citizen-perspective-panel",
+    "version": "citizen-views-v1",
+    "sourceRules": "공개 공론화의 의제만 사용한다. 실제 시민의 발언·인물·개인별 선호는 입력하지 않았다. 실제 집계 결과와 최종 권고는 모델 입력에서 제외한다.",
+    "stages": [
+      "관점 가정",
+      "질의 교환 (모델 생성)",
+      "검토의견서 (모델 생성)"
+    ],
+    "defaultRounds": 1,
+    "simulationRules": "명시한 가상 관점을 유지하면서 서로 확인할 질문을 생성하고, 포함된 관점에 근거한 검토의견서를 작성한다. 실제 숙의 절차·시간·설득 효과를 재현하지 않는다.",
+    "order": "설정된 관점 순서를 유지하며 추가 관점은 뒤에 배치",
+    "budget": "동일 라운드와 역할별 출력 상한 사용; 구성에 따라 총 발언량은 달라짐"
+  },
+  "historicalOutcome": {
+    "status": "aggregate_only",
+    "text": "의제 1이 3.40점, 의제 2가 3.27점이었지만 두 의제 간 통계적으로 유의미한 차이는 없었다고 발표했습니다. 이 집계는 실제 조사 결과이며, 아래 가상 관점 패널의 모델 의견서와 정확도를 계산하지 않습니다."
+  },
+  "historicalTimeline": [],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 가상 관점 4개",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "add-citizen-admissions-2018-region",
+      "name": "지역 기회 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-admissions-2018-region"
+      ]
+    },
+    {
+      "id": "add-citizen-admissions-2018-diversity",
+      "name": "선발 다양성 관점 (가정) 추가",
+      "remove": [],
+      "add": [
+        "citizen-admissions-2018-diversity"
+      ]
+    }
+  ]
+}

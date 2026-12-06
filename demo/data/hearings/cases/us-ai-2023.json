@@ -1,0 +1,172 @@
+{
+  "id": "us-ai-2023",
+  "title": "AI 감독과 안전 기준",
+  "subtitle": "Oversight of A.I.: Rules for Artificial Intelligence",
+  "date": "2023-05-16",
+  "time": "10:00 개회",
+  "country": "미국",
+  "venue": "미 상원 법사위원회 개인정보·기술·법 소위원회",
+  "theme": "AI 안전·규제",
+  "color": "#705a91",
+  "agenda": "AI 모델의 안전 평가·감독과 위험별 규제 접근을 검토한다.",
+  "rosterScope": "공식 회의록의 진술인 3명. 의원 질의 전체를 개별 인물로 재현하지 않습니다.",
+  "coverage": "정부 공식 진술·질의응답 회의록",
+  "sources": [
+    {
+      "id": "us-ai-record",
+      "title": "Oversight of A.I.: Rules for Artificial Intelligence · 미국 정부 공식 회의록",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm",
+      "localFile": "ai-2023.txt",
+      "kind": "official_full_transcript",
+      "sha256": "ce261b4bbaa46d9ded5a7fe97ffd4766ef86c437e39cefd51f05196d94796c66"
+    }
+  ],
+  "issues": [
+    {
+      "id": "licensing",
+      "title": "일정 능력 기준 이상의 모델에 허가 요건을 둘까?"
+    },
+    {
+      "id": "assessment",
+      "title": "고위험 사용 사례의 영향평가와 고지를 요구할까?"
+    },
+    {
+      "id": "independent-review",
+      "title": "출시 전에 독립 연구자의 안전 평가를 보장할까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "role": "OpenAI CEO (청문회 당시)",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "sam-altman-e1",
+          "sourceId": "us-ai-record",
+          "locator": "Statement of Samuel Altman, 인쇄면 6–7쪽",
+          "text": "일정 능력 기준을 넘는 AI 모델의 개발·출시에 허가와 시험 요건을 검토하고, 강력한 모델의 안전 기준과 국제 공조를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "christina-montgomery",
+      "name": "Christina Montgomery",
+      "role": "IBM 개인정보·신뢰 책임자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "christina-montgomery-e1",
+          "sourceId": "us-ai-record",
+          "locator": "Statement of Christina Montgomery, 인쇄면 7–9쪽",
+          "text": "기술 전체보다 사용 사례의 위험에 비례하는 정밀 규제를 제안한다. 고위험 영향평가, AI 사용 고지, 사람에게 연락할 수 있는 경로를 강조한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "gary-marcus",
+      "name": "Gary Marcus",
+      "role": "뉴욕대 명예교수·AI 연구자",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "gary-marcus-e1",
+          "sourceId": "us-ai-record",
+          "locator": "Statement of Gary Marcus, 인쇄면 9–11쪽",
+          "text": "모델의 신뢰성 부족과 허위정보 위험을 지적한다. 독립 과학자의 출시 전 접근·평가, 정부 협력, 국제적이고 중립적인 안전 연구를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "public-service-user",
+      "name": "공공서비스 이용자 (가정)",
+      "role": "추가하는 가상 이해관계자",
+      "kind": "hypothetical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "public-service-user-e1",
+          "sourceId": "scenario-input",
+          "locator": "데모의 명시적 가정",
+          "text": "공공서비스의 AI 판단에 대해 설명과 사람의 재검토 경로가 명확해야 한다는 관점을 가정한다. 실제 피해 경험은 설정하지 않는다.",
+          "textKind": "scenario_assumption"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "us-witness-statements-questions",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "공식 회의록의 진술인 3명 소개, 기록에 수록된 순서의 진술과 의원 질의응답을 사용한다. 압축 질문 교환은 원 회의의 발언 횟수를 재현하지 않는다.",
+    "stages": [
+      "진술인 입장 정리",
+      "진행자 질의·진술인 응답 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "no_vote_recorded",
+    "text": "확보한 회의록에는 진술·질의 후 산회가 기록되어 있습니다. 해당 청문회에서 단일 합의나 법안 표결이 이뤄졌다고 제시하지 않습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "진술인별 의견 진술",
+      "actors": [
+        "sam-altman",
+        "christina-montgomery",
+        "gary-marcus"
+      ],
+      "sourceId": "us-ai-record",
+      "locator": "Witness introductions 및 각 Statement",
+      "kind": "recorded"
+    },
+    {
+      "label": "의원 질의와 답변",
+      "actors": [],
+      "sourceId": "us-ai-record",
+      "locator": "진술 이후의 질의응답 본문",
+      "kind": "recorded"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "원 진술인 3명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "without-scientist",
+      "name": "독립 연구자 제외",
+      "remove": [
+        "gary-marcus"
+      ],
+      "add": []
+    },
+    {
+      "id": "with-public-user",
+      "name": "공공서비스 이용자 추가 (가정)",
+      "remove": [],
+      "add": [
+        "public-service-user"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}

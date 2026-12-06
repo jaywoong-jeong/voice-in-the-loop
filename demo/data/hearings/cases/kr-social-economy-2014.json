@@ -1,0 +1,301 @@
+{
+  "id": "kr-social-economy-2014",
+  "title": "사회적경제: 누구의 기본법인가",
+  "subtitle": "범사회적경제 제1차 서울 공청회",
+  "date": "2014-08-11",
+  "time": "15:00–17:30",
+  "country": "대한민국",
+  "venue": "서울시 사회적경제지원센터",
+  "theme": "법의 범주·거버넌스",
+  "color": "#986042",
+  "agenda": "사회적경제기본법의 정의·범주, 기존 개별법과의 관계, 민간 거버넌스와 사회적금융을 논의한다.",
+  "rosterScope": "프로그램의 발제·지정토론자 7명. 본문이 없는 2명은 입장을 생성하지 않으며, 녹취의 현장 발언자는 별도로 추가할 수 있습니다.",
+  "coverage": "주최 측 프로그램·발제문·지정토론문 및 종합토론 부분 녹취",
+  "sources": [
+    {
+      "id": "se-program",
+      "title": "주최 측 프로그램·지정토론 자료집",
+      "url": "https://sehub.net/archives/10880",
+      "localFile": "social-economy-2014-2.pdf",
+      "kind": "organizer_booklet",
+      "sha256": "4e54fbc20fe9796f38906295bd10079b0afdf2f6823d34efd5789cda2a6e2350"
+    },
+    {
+      "id": "se-kim",
+      "title": "김혜원 발제문",
+      "url": "https://sehub.net/archives/10880",
+      "localFile": "social-economy-2014-0.pdf",
+      "kind": "presenter_material",
+      "sha256": "50ba2172fc12bc1349bc3503439786f1305c54b0a1ac81aeb9f05546af1cb772"
+    },
+    {
+      "id": "se-yang",
+      "title": "양동수 발제문",
+      "url": "https://sehub.net/archives/10880",
+      "localFile": "social-economy-2014-1.pdf",
+      "kind": "presenter_material",
+      "sha256": "77e1b5f32961911ac3c0381afc8bac7a36169148d1469fd917e59ac95ed4b888"
+    },
+    {
+      "id": "se-discussion",
+      "title": "주최 측 공개 종합토론 녹취 (HWP)",
+      "url": "https://sehub.net/archives/10880",
+      "localFile": "social-economy-2014-3.hwp",
+      "kind": "organizer_partial_transcript",
+      "sha256": "3333af5ed95fa9db29855083889f50143e25bc0f758c503f723a7705061bfad6"
+    }
+  ],
+  "issues": [
+    {
+      "id": "scope",
+      "title": "비영리·공동체까지 법의 범주를 넓힐까?"
+    },
+    {
+      "id": "autonomy",
+      "title": "민간 당사자의 자치·참여 원칙을 명시할까?"
+    },
+    {
+      "id": "finance",
+      "title": "정부 출연 중심 발전기금을 기본 수단으로 삼을까?"
+    }
+  ],
+  "participants": [
+    {
+      "id": "kim-hyewon",
+      "name": "김혜원",
+      "role": "한국교원대 교수",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "kim-hyewon-e1",
+          "sourceId": "se-kim",
+          "locator": "발제문 사회적경제의 의의 / 종합토론의 김혜원 발언",
+          "text": "사회적경제의 의미를 폭넓은 제3섹터에서 설명한다. 경제 활동을 하는 비영리·자조 조직과 민주적 의사결정, 미션 지향성을 다룬다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "yang-dongsoo",
+      "name": "양동수",
+      "role": "재단법인 동천 상임변호사",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "yang-dongsoo-e1",
+          "sourceId": "se-yang",
+          "locator": "발제문 1. 기본법의 역할",
+          "text": "기본법은 정의·원칙·거버넌스와 개별법의 근거를 두는 틀로 보고, 구체 지원수단을 모두 담는 실행법과 구분한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "lee-hongkyun",
+      "name": "이홍균",
+      "role": "여의도연구원 연구위원",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "lee-hongkyun-e1",
+          "sourceId": "se-program",
+          "locator": "자료집 인쇄면 49쪽 이후 / 종합토론 해당 발언",
+          "text": "부처별 칸막이와 중복 규제를 줄이는 입법 취지를 설명한다. 녹취에서 조직 범주와 기존 협동조합 포함 문제를 논의한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "lee-hoesoo",
+      "name": "이회수",
+      "role": "사회적경제정책협의회 간사",
+      "kind": "historical",
+      "baseline": true,
+      "supported": false,
+      "evidence": [
+        {
+          "id": "lee-hoesoo-e1",
+          "sourceId": "se-program",
+          "locator": "인쇄면 55–56쪽: 제목·성명만 수록",
+          "text": "프로그램의 이름과 역할만 확인했습니다. 자료집에 해당 지정토론의 본문이 없어 구체적 입장은 재구성하지 않습니다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "lee-seungmin",
+      "name": "이승민",
+      "role": "사회적경제위원회 간사",
+      "kind": "historical",
+      "baseline": true,
+      "supported": false,
+      "evidence": [
+        {
+          "id": "lee-seungmin-e1",
+          "sourceId": "se-program",
+          "locator": "인쇄면 57–58쪽: 제목·성명만 수록",
+          "text": "프로그램의 이름과 역할만 확인했습니다. 자료집에 해당 지정토론의 본문이 없어 구체적 입장은 재구성하지 않습니다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "yoo-jungkyu",
+      "name": "유정규",
+      "role": "지역재단 상임이사",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "yoo-jungkyu-e1",
+          "sourceId": "se-program",
+          "locator": "인쇄면 59–66쪽",
+          "text": "사람 중심의 배분과 민주적 의사결정을 강조하며 국가의 정책적 영향 아래 자율성이 약한 국내 사회적경제의 맥락을 검토한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "lee-eunae",
+      "name": "이은애",
+      "role": "서울시 사회적경제지원센터 센터장",
+      "kind": "historical",
+      "baseline": true,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "lee-eunae-e1",
+          "sourceId": "se-program",
+          "locator": "인쇄면 67쪽 이후 및 종합토론 마지막 발언",
+          "text": "거버넌스를 정부 간 조정에 한정하지 않고 민간 자치·협치를 강화할 필요를 제시한다. 녹취에서 당사자 기여와 다양한 재원을 가진 기금을 논의한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "lim-changkyu",
+      "name": "임창규",
+      "role": "한국사회투자 사무국장",
+      "kind": "historical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "lim-changkyu-e1",
+          "sourceId": "se-discussion",
+          "locator": "종합토론 녹취 첫 발언",
+          "text": "녹취에서 지속가능한 사업체 중심의 법적 범주와 공적 자금을 토대로 하는 지역 사회적금융 생태계를 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    },
+    {
+      "id": "yoo-jinho",
+      "name": "유진호",
+      "role": "청소대안기업연합회 사무국장",
+      "kind": "historical",
+      "baseline": false,
+      "supported": true,
+      "evidence": [
+        {
+          "id": "yoo-jinho-e1",
+          "sourceId": "se-discussion",
+          "locator": "종합토론 녹취 유진호 발언",
+          "text": "녹취에서 현장 이해당사자의 다양한 목소리와 구체적인 애로점을 중심으로 공청회를 구성할 것을 제안한다.",
+          "textKind": "curator_paraphrase"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "id": "presentations-designated-floor",
+    "version": "hearing-reconstruction-v1",
+    "sourceRules": "프로그램 인쇄면 3쪽: 발제 25분씩 2회, 지정토론 50분, 종합토론 30분. 원문 녹취는 종합토론 부분만 확보.",
+    "stages": [
+      "발제·지정토론 자료의 입장 정리",
+      "종합토론 질의·응답 (시뮬레이션)",
+      "검토의견서 (모델 생성)"
+    ],
+    "simulationRules": "기록 기반 입장 정리 후 진행자 질의, 참여자별 응답, 검토의견서 작성을 압축 실행합니다. 응답 라운드와 토큰 예산은 실험 설정이며 실제 회의 횟수·발언시간을 재현한 수치가 아닙니다.",
+    "defaultRounds": 1,
+    "order": "기록의 진술인 순서를 유지하며 추가 구성원은 뒤에 배치",
+    "budget": "동일한 라운드 수와 공통 출력 상한 사용; 실측 토큰 수를 실행별 기록"
+  },
+  "historicalOutcome": {
+    "status": "discussion_continued",
+    "text": "종합토론 녹취는 법의 범주·기본법 성격·기금과 거버넌스의 이견 및 계속 논의할 필요를 보여줍니다. 정식 표결·합의문은 확보 자료에 없습니다."
+  },
+  "historicalTimeline": [
+    {
+      "label": "프로그램의 발제·지정토론",
+      "actors": [
+        "kim-hyewon",
+        "yang-dongsoo",
+        "lee-hongkyun",
+        "lee-hoesoo",
+        "lee-seungmin",
+        "yoo-jungkyu",
+        "lee-eunae"
+      ],
+      "sourceId": "se-program",
+      "locator": "인쇄면 3쪽",
+      "kind": "programme"
+    },
+    {
+      "label": "종합토론: 현장 질문",
+      "actors": [
+        "lim-changkyu",
+        "yoo-jinho"
+      ],
+      "sourceId": "se-discussion",
+      "locator": "녹취 첫 부분",
+      "kind": "partial_record"
+    },
+    {
+      "label": "종합토론: 답변·재논의",
+      "actors": [
+        "lee-hongkyun",
+        "kim-hyewon",
+        "yang-dongsoo",
+        "lee-eunae"
+      ],
+      "sourceId": "se-discussion",
+      "locator": "녹취 뒷부분",
+      "kind": "partial_record"
+    }
+  ],
+  "presets": [
+    {
+      "id": "original",
+      "name": "프로그램 기본 패널 7명",
+      "remove": [],
+      "add": []
+    },
+    {
+      "id": "with-field",
+      "name": "녹취의 현장 발언자 2명 추가",
+      "remove": [],
+      "add": [
+        "lim-changkyu",
+        "yoo-jinho"
+      ]
+    },
+    {
+      "id": "without-governance",
+      "name": "민간 거버넌스 진술인 제외",
+      "remove": [
+        "lee-eunae"
+      ],
+      "add": []
+    }
+  ],
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-03-v1"
+}
