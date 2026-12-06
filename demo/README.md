@@ -1,6 +1,6 @@
 # 데모 웹
 
-공청회 리허설 데모의 웹 앱이다. 무엇을 보여주는지는 저장소 루트의 [README](../README.md)와 [발표 흐름](../docs/presentation-flow.md)을 본다.
+실제 공청회 기록에 관점과 질문을 더하는 데모의 웹 앱이다. 프로젝트 소개는 [README](../README.md), 화면별 안내는 [발표 흐름](../docs/presentation-flow.md)에 있다.
 
 ## 구조
 

@@ -273,7 +273,7 @@ function RehearsalForm({ source, saved }) {
       <span>{person.name} <small>{person.role}{!person.supported && " · 입장 자료 없음"}</small></span>
     </label>)}</div>;
   return <>
-    <nav className="demo-stage-nav" aria-label="리허설 단계">
+    <nav className="demo-stage-nav" aria-label="새 공청회 단계">
       <button type="button" aria-current={stage === "config" ? "step" : undefined} onClick={() => go("config")} disabled={busy}>1. 구성</button>
       <button type="button" aria-current={stage === "run" ? "step" : undefined} onClick={() => go("run")} disabled={!runs.length}>2. 진행</button>
       <button type="button" aria-current={stage === "compare" ? "step" : undefined} onClick={() => go("compare")} disabled={!runs.some((run) => run.status === "completed") || busy}>3. 비교</button>

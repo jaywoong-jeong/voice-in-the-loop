@@ -82,7 +82,7 @@ export default function HearingLab() {
               <div className="demo-links">
                 {item.category !== "citizen" && <>
                   <a href={validationPath(item.id)}>실제 기록과 L1·L2 검증</a>
-                  <a href={`/rehearsal/${encodeURIComponent(item.id)}${query.get("run") ? `?saved=${encodeURIComponent(query.get("run"))}` : ""}`}>이 구성으로 리허설</a>
+                  <a href={`/rehearsal/${encodeURIComponent(item.id)}${query.get("run") ? `?saved=${encodeURIComponent(query.get("run"))}` : ""}`}>이 사례에서 관점 바꾸기</a>
                 </>}
               </div>
             </header>

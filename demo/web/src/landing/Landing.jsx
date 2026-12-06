@@ -120,8 +120,8 @@ export default function Landing() {
             <Suspense fallback={null}><Dithering colorBack="#00000000" colorFront="#171717" shape="warp" type="4x4" speed={hovered ? 0.6 : 0.2} className="size-full" minPixelRatio={1} /></Suspense>
           </div>}
           <div className="landing-content demo-hero-content">
-            <h1 className="landing-title">공청회를<br />미리 열어본다면?</h1>
-            <p className="landing-description">실제 기록으로 공청회를 리허설하고, 참여 구성을 바꿨을 때 어떤 쟁점과 의견이 달라지는지 살펴봅니다.</p>
+            <h1 className="landing-title">공청회에<br />더 많은 관점을</h1>
+            <p className="landing-description">실제 공청회 기록에 새로운 관점과 확인 질문을 더합니다. 어떤 논거가 새로 드러나고, 쟁점별 검토의견이 어떻게 달라지는지 살펴봅니다.</p>
             <div className="landing-actions demo-hero-actions">
               <a className="demo-primary" href="#simulation">사용 흐름 보기 <ArrowDown aria-hidden="true" size={17} /></a>
               <a href="/cases">공청회 사례 열기 <ArrowUpRight aria-hidden="true" size={17} /></a>
