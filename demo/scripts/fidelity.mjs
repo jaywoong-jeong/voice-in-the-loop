@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // L1·L2 fidelity: compare simulated hearings with the real record.
 //
-//   node demo/scripts/fidelity.mjs [--cases a,b,c] [--sources <dir>]
+//   node demo/scripts/fidelity.mjs [--cases a,b,c] [--sources <dir>] [--conditions oracle]
 //
 // Needs an OpenAI-compatible chat endpoint in the environment (LLM_BASE_URL,
 // LLM_API_KEY, LLM_MODEL), read from the repository root .env if present.
@@ -245,14 +245,19 @@ function runTranscript(run) {
   return lines.join("\n");
 }
 
-async function baselineTranscript(c, roster, kind, seed) {
+async function baselineTranscript(c, roster, kind, seed, ref) {
   const agenda =
     kind === "agenda"
       ? `\n안건 요약: ${c.agenda || c.subtitle || ""}\n다룰 쟁점:\n${c.issues.map((x) => `- ${x.title}`).join("\n")}`
       : "";
+  const revealed = kind === "oracle"
+    ? `
+평가에 쓰는 실제 기록의 자동 코딩 요약을 참고 자료로 제공한다. 실제 인용문을 만들지 말고 쟁점, 발언자, 입장, 조건, 논거를 이 자료에서 확인하라.
+${JSON.stringify({ issues: ref.issues, units: ref.units })}`
+    : "";
   const res = await ask(
     `당신은 공청회를 시뮬레이션한다. 주어진 정보만 사용한다. JSON만 출력한다.`,
-    `공청회 제목: ${c.title}${agenda}
+    `공청회 제목: ${c.title}${agenda}${revealed}
 참석자 (진술인):
 ${rosterText(roster)}
 
@@ -406,7 +411,7 @@ async function evaluate(c, roster, ref, transcript, seed) {
       conditionLost: rel("condition_lost"),
       reversed: rel("reversed"),
       other: rel("other"),
-      pairs: pairs.map((x) => ({ ref: R[x.r].id, sim: S[x.s].reason, relation: x.relation })),
+      pairs: pairs.map((x) => ({ ref: R[x.r].id, sim: S[x.s].reason, simStance: S[x.s].stance, simCondition: S[x.s].condition, relation: x.relation })),
     });
   }
   const sum = (k) => speakers.reduce((s, x) => s + x[k], 0);
@@ -426,8 +431,12 @@ async function evaluate(c, roster, ref, transcript, seed) {
 const CONDITIONS = [
   { id: "names", label: "이름·직함만", note: "기준선. 이름과 직함만 주고 모델이 공청회 전체를 생성" },
   { id: "agenda", label: "안건만", note: "기준선. 이름·직함과 안건·쟁점 목록만 제공" },
-  { id: "panel", label: "자료 기반 패널", note: "이 데모의 방식. 진술 자료 요약을 고정 입력으로 쓰고 질의·의견서를 생성 (저장된 실행)" },
+  { id: "panel", label: "자료 기반 패널", note: "진술 자료 요약을 고정 입력으로 사용한 저장된 실행" },
+  { id: "oracle", label: "기록 공개 참고선", note: "비교에 쓰는 실제 기록의 코딩 요약을 모델에 미리 제공한 참고 상한 조건" },
 ];
+const selectedConditions = arg("--conditions", CONDITIONS.map(({ id }) => id).join(",")).split(",");
+if (selectedConditions.some(id => !CONDITIONS.some(condition => condition.id === id))) throw Error("Unknown condition");
+const partial = selectedConditions.length < CONDITIONS.length;
 const summarize = (xs) => {
   const v = xs.filter((x) => typeof x === "number");
   if (!v.length) return null;
@@ -451,7 +460,9 @@ for (const caseId of CASES) {
     .map(({ id, name, role }) => ({ id, name, role }));
   console.log(`${caseId}: ${roster.length} speakers`);
   const refFile = path.join(OUT_DATA, `${caseId}.reference.json`);
-  const ref = await buildReference(c, roster);
+  const oldCase = result.cases.find(item => item.caseId === caseId);
+  if (partial && !oldCase) throw Error(`Generate the full reference for ${caseId} first.`);
+  const ref = partial ? oldCase.reference : await buildReference(c, roster);
   fs.writeFileSync(
     refFile,
     `${JSON.stringify({ caseId, model: LLM_MODEL, reviewed: false, sources: SOURCE_FILES[caseId], ...ref }, null, 2)}\n`,
@@ -465,23 +476,24 @@ for (const caseId of CASES) {
     .filter((r) => r.roster.every((p) => p.kind === "historical"))
     .sort((a, b) => a.seed - b.seed);
 
-  const rows = [];
-  for (const cond of CONDITIONS) {
-    for (const seed of SEEDS) {
+  const rows = partial ? oldCase.runs.filter(row => !selectedConditions.includes(row.condition)) : [];
+  for (const cond of CONDITIONS.filter(condition => selectedConditions.includes(condition.id))) {
+    const evaluated = await pool(SEEDS, 2, async (seed) => {
       let transcript;
       let runId = null;
       if (cond.id === "panel") {
         const run = panelRuns.find((r) => r.seed === seed);
-        if (!run) continue;
+        if (!run) return null;
         transcript = runTranscript(run);
         runId = run.id;
-      } else transcript = await baselineTranscript(c, roster, cond.id, seed);
+      } else transcript = await baselineTranscript(c, roster, cond.id, seed, ref);
       const m = await evaluate(c, roster, ref, transcript, seed);
-      rows.push({ condition: cond.id, seed, runId, ...m });
       console.log(
         `  ${cond.id} seed ${seed}: L1 ${m.l1.recall.toFixed(2)} jsd ${m.l1.jsd.toFixed(2)} | L2 recall ${m.l2.recall?.toFixed(2)} precision ${m.l2.precision?.toFixed(2)}`,
       );
-    }
+      return { condition: cond.id, seed, runId, ...m };
+    });
+    rows.push(...evaluated.filter(Boolean));
   }
   const byCond = Object.fromEntries(
     CONDITIONS.map((cond) => {
@@ -508,7 +520,7 @@ for (const caseId of CASES) {
     summary: byCond,
     runs: rows,
   };
-  result.cases = [...result.cases.filter((item) => item.caseId !== caseId), completed];
+  result.cases = oldCase ? result.cases.map(item => item.caseId === caseId ? completed : item) : [...result.cases, completed];
   const temporary = `${OUT_PUBLIC}.${process.pid}.tmp`;
   fs.writeFileSync(temporary, `${JSON.stringify(result)}\n`);
   fs.renameSync(temporary, OUT_PUBLIC);

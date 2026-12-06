@@ -83,3 +83,50 @@
   .demo-story nav { position: static; grid-template-columns: repeat(2, 1fr); padding-top: 18px; }
   .demo-chapter { min-height: 0; padding-block: 56px; scroll-margin-top: 86px; }
 }
+
+.demo-section-label { margin: 8px 0 12px; color: var(--demo-dim); font-size: .88rem; font-weight: 600; }
+.demo-other-cases { margin-top: 18px; border-top: 1px solid var(--demo-line); padding-top: 12px; }
+.demo-other-cases > summary { cursor: pointer; min-height: 40px; }
+.demo-validation-panel { padding: clamp(16px, 3vw, 32px); min-width: 0; }
+.demo-validation-panel h2 { font-size: 1.55rem; font-weight: 700; margin-bottom: 14px; }
+.demo-validation-panel h3 { margin-block: 18px 9px; font-weight: 700; }
+.demo-validation-panel section { margin-block: 16px 25px; }
+.demo-validation-panel p { line-height: 1.65; }
+.demo-validation-panel .demo-table-wrap { margin-top: 12px; }
+.demo-validation-panel select { border: 1px solid var(--demo-line); border-radius: 5px; min-height: 44px; max-width: 100%; padding-inline: 8px; }
+.demo-validation-panel :is(td, li) a { text-decoration: underline; text-underline-offset: 3px; }
+.demo-matrix td { min-width: 90px; }
+.demo-matrix th:first-child { min-width: 190px; }
+.demo-evidence-item { border-top: 1px solid var(--demo-line); padding-block: 12px; }
+.demo-evidence-item h4 { font-weight: 700; margin-bottom: 8px; }
+.demo-evidence-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.demo-evidence-pair > div { background: var(--demo-paper); padding: 12px 14px; border-radius: 6px; }
+.demo-evidence-pair p { margin-block: 6px; }
+.demo-evidence-pair small { color: var(--demo-dim); }
+@media (max-width: 620px) {
+  .demo-evidence-pair { grid-template-columns: 1fr; }
+  .hl .hl-result-tabs { overflow-x: auto; }
+}
+.demo-stage-nav { display: flex; gap: 20px; margin-block: 18px; border-block: 1px solid var(--demo-line); }
+.demo-stage-nav button { min-height: 45px; padding-inline: 4px; color: var(--demo-dim); }
+.demo-stage-nav button[aria-current] { color: var(--demo-ink); font-weight: 700; box-shadow: inset 0 -2px var(--demo-ink); }
+.demo-stage > .drt { max-width: 730px; min-height: 280px; margin: 10px auto; }
+.demo-playback { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-block: 8px; }
+.demo-playback button, .demo-stage .demo-links button:not(.demo-primary) { padding: 8px 10px; border: 1px solid var(--demo-line); border-radius: 6px; min-height: 40px; }
+.demo-playback input { flex: 1; min-width: 75px; }
+.demo-stage .demo-evidence-pair { margin-bottom: 18px; }
+.demo-stage > .demo-primary { margin-top: 14px; }
+.demo-experiment-tabs > a { display: inline-flex; align-items: center; min-height: 45px; text-decoration: none !important; }
+.demo-experiment-tabs > a[aria-current] { box-shadow: inset 0 -2px var(--demo-ink); }
+.demo-persona-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 10px; }
+.demo-persona-grid article { padding: 14px; border: 1px solid var(--demo-line); border-radius: 8px; }
+.demo-persona-grid h4 { margin-bottom: 10px; font-weight: 700; }
+.demo-persona-example { display: grid; gap: 10px; margin-top: 20px; }
+.demo-persona-example article { padding: 13px 15px; border: 1px solid var(--demo-line); border-radius: 6px; }
+.demo-persona-example h3, .demo-walkthrough h3 { margin-bottom: 7px; font-weight: 700; }
+.demo-persona-example article p { margin: 6px 0; font-size: .94rem; }
+.demo-persona-example article a { text-decoration: underline; text-underline-offset: 3px; }
+.demo-walkthrough { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(225px, 100%), 1fr)); gap: 12px; margin-top: 20px; }
+.demo-walkthrough article { padding: 10px; border: 1px solid var(--demo-line); border-radius: 8px; }
+.demo-walkthrough img { width: 100%; height: auto; aspect-ratio: 720 / 470; object-fit: cover; object-position: top; background: var(--demo-paper); border: 1px solid var(--demo-line); border-radius: 5px; margin-bottom: 10px; }
+.demo-walkthrough a { display: inline-flex; min-height: 42px; align-items: center; gap: 6px; text-decoration: underline; text-underline-offset: 3px; }

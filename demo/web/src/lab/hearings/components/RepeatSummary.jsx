@@ -6,7 +6,7 @@ export default function RepeatSummary({ runs, anchor, issues }) {
   for (const run of runs.filter(
     (r) => r.status === "completed" && comparable(anchor, r),
   )) {
-    const key = run.roster.map((p) => p.id).join();
+    const key = JSON.stringify([run.roster.map((person) => person.id), run.facilitation]);
     const group = groups.get(key) || [];
     group.push(run);
     groups.set(key, group);

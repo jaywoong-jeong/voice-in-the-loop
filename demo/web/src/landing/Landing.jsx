@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { fetchCases } from "../lab/hearings/api.js";
+import { personaSource } from "../rehearsal/perspectives.js";
 
 const Dithering = lazy(() => import("@paper-design/shaders-react").then(({ Dithering }) => ({ default: Dithering })));
 
@@ -11,24 +13,74 @@ const chapters = [
     href: "/cases", link: "저장된 공청회 재생",
   },
   {
-    id: "method", label: "검증", title: "같은 쟁점을 다뤘을까? 같은 이유였을까?",
+    id: "validation", label: "검증", title: "같은 쟁점을 다뤘을까? 같은 이유였을까?",
     description: "비교 대상 기록을 따로 두고 여러 seed로 실행합니다. 실제 기록과 모델 로그에서 쟁점을 추출한 뒤, 누가 어떤 조건에서 무슨 이유로 그 입장을 냈는지까지 비교합니다.",
-    steps: ["L1 · 쟁점 재현과 발언 비중", "L2 · 발언자별 입장·조건·논거"],
-    href: "/cases/us-ai-2023/validation", link: "L1·L2 비교 열기",
+    steps: ["여러 seed로 반복", "L1 · 쟁점과 발언 비중", "L2 · 발언자별 입장·논거", "기준선과 기록 공개 참고선"],
+    href: "/cases/us-ai-2023?tab=validation", link: "L1·L2 비교 열기",
   },
   {
-    id: "personas", label: "페르소나", title: "관점을 만드는 데 어떤 자료를 쓸까?",
+    id: "persona", label: "페르소나", title: "관점을 만드는 데 어떤 자료를 쓸까?",
     description: "실존 발언자의 입장은 공개 기록의 요약으로 고정합니다. 추가 관점은 가상의 역할과 상황으로 표시합니다. 실험에서는 역할, 합성 배경, 자료 요약을 각각 넣거나 빼고 모델 출력의 변화를 관찰했습니다.",
     steps: ["역할", "역할 + 합성 배경", "역할 + 자료 요약", "역할 + 둘 다"],
-    href: "/experiments#persona", link: "페르소나 조건 실험 보기",
+    href: "/experiments/persona", link: "페르소나 조건 실험 보기",
   },
   {
-    id: "try", label: "직접 실행", title: "패널을 바꾸면 어떤 판단이 달라질까?",
+    id: "how-to", label: "직접 실행", title: "패널을 바꾸면 어떤 판단이 달라질까?",
     description: "공청회 사례를 고르고 참여자를 넣거나 빼세요. 진행자의 질문 방향과 라운드도 바꿀 수 있습니다. 원 구성과 변경 구성을 같은 모델과 seed로 실행하고, 쟁점별 의견서를 나란히 비교합니다.",
-    steps: ["사례 선택", "구성 변경", "API 키로 실행", "결과 비교"],
-    href: "/rehearsal", link: "새 공청회 설정",
   },
 ];
+
+const walkthrough = [
+  ["cases", "사례 고르기", "/cases"],
+  ["config", "참여 구성과 진행 방식 바꾸기", "/rehearsal/us-ai-2023"],
+  ["run", "실행 또는 저장된 기록 재생", "/rehearsal/us-ai-2023/run"],
+  ["compare", "원 구성과 결과 비교", "/rehearsal/us-ai-2023/compare"],
+];
+
+function PersonaExample() {
+  const [example, setExample] = useState(null);
+  useEffect(() => {
+    let current = true;
+    fetchCases().then(({ cases }) => {
+      const hearing = cases.find(({ id }) => id === "us-ai-2023");
+      const speaker = hearing?.participants.find(({ id }) => id === "gary-marcus");
+      if (!current || !speaker?.evidence.length) return;
+      const note = speaker.evidence[0];
+      setExample({ speaker, note, source: hearing.sources.find(({ id }) => id === note.sourceId) });
+    }).catch(() => {});
+    return () => { current = false; };
+  }, []);
+  return <div className="demo-persona-example">
+    {example && <div className="demo-evidence-pair">
+      <article>
+        <h3>공개 진술 자료</h3>
+        <p>{example.note.text}</p>
+        {example.source?.url && <a href={example.source.url} target="_blank" rel="noreferrer">{example.note.locator}</a>}
+      </article>
+      <article>
+        <h3>기록 기반 발언자 카드</h3>
+        <strong>{example.speaker.name} · {example.speaker.role}</strong>
+        <p>공개 진술의 입장 요약을 고정합니다. 실행 중 모델은 관련 자료를 선택해 확인 질문을 작성합니다.</p>
+      </article>
+    </div>}
+    <div className="demo-evidence-pair">
+      <article><h3>추가 관점 · 가정</h3><p>예를 들어 소규모 사업자의 심사 비용 부담을 가정해 별도 자리에 넣을 수 있습니다.</p></article>
+      <article><h3>합성 인물 · 배경</h3><p>지역과 직업 같은 배경을 추가할 수 있습니다. 합성 배경에는 정책 입장을 부여하지 않습니다.</p>
+        <a href={personaSource} target="_blank" rel="noreferrer">합성 프로필 출처</a></article>
+    </div>
+  </div>;
+}
+
+function Walkthrough() {
+  return <>
+    <div className="demo-walkthrough">{walkthrough.map(([id, title, href]) => <article key={id}>
+      <img src={`/tutorial/${id}.jpg`} alt={`${title} 데모 화면`} width="720" height="470" loading="lazy" />
+      <h3>{title}</h3>
+      <a href={href} aria-label={`${title} 해 보기`}>해 보기 <ArrowUpRight aria-hidden="true" size={15} /></a>
+    </article>)}</div>
+    <p className="demo-links"><a href="/experiments/persona">실험에서 조건별 답변 비교 <ArrowUpRight aria-hidden="true" size={16} className="inline" /></a></p>
+  </>;
+}
 
 export default function Landing() {
   const [active, setActive] = useState(chapters[0].id);
@@ -87,8 +139,11 @@ export default function Landing() {
         {chapters.map(({ id, title, description, steps, href, link }) => <section className="demo-chapter" id={id} key={id}>
           <h2>{title}</h2>
           <p>{description}</p>
-          <ol>{steps.map((step) => <li key={step}>{step}</li>)}</ol>
-          <a href={href}>{link} <ArrowUpRight aria-hidden="true" size={17} /></a>
+          {id === "persona" && <PersonaExample />}
+          {id === "how-to" ? <Walkthrough /> : <>
+            <ol>{steps.map((step) => <li key={step}>{step}</li>)}</ol>
+            <a href={href}>{link} <ArrowUpRight aria-hidden="true" size={17} /></a>
+          </>}
         </section>)}
       </div>
     </div>

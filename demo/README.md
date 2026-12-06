@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | `/` | 랜딩 | `web/src/landing/` |
 | `/cases` | 공청회 사례와 저장된 실행 | `web/src/lab/hearings/` |
-| `/cases/<caseId>/validation` | 사례별 L1·L2 지표와 근거 | `web/src/lab/hearings/` |
-| `/rehearsal` | 사용자 키로 새 공청회 실행 | `web/src/rehearsal/`, `shared/hearing-engine.mjs` |
-| `/experiments` | 페르소나와 구성 변경 실험 | `web/src/experiments/` |
+| `/cases/<caseId>?tab=validation` · `?tab=record` | 사례별 L1·L2 지표와 근거 | `web/src/lab/hearings/` |
+| `/rehearsal/<caseId>` · `/run` · `/compare` | 구성, 저장된 실행 재생 또는 라이브 실행, 비교 | `web/src/rehearsal/`, `shared/hearing-engine.mjs` |
+| `/experiments/{persona,topics,runs}` | 페르소나 답변, 비교 범위, 구성 변경 실행 | `web/src/experiments/` |
 
 저장된 실행과 검증은 정적 JSON을 읽는다. 새 실행은 브라우저에서 사용자의 OpenRouter 키로 모델을 호출한다.
 
@@ -25,9 +25,9 @@ npm run build    # web/dist 정적 빌드
 
 ## 새 공청회 실행
 
-1. `/rehearsal`에서 공청회 사례와 참여자를 고른다. 필요하면 가상 역할과 가정을 추가한다.
-2. 진행자 질문 방향, 라운드, seed를 고르고 원 구성 비교 여부를 선택한다.
-3. OpenRouter API 키와 JSON 응답을 지원하는 모델 ID를 입력하고 실행한다. 완료하면 검토의견과 근거를 비교하고 JSON으로 내려받을 수 있다.
+1. `/rehearsal`에서 공청회 사례와 참여자를 고른다. 저장된 실행만 재생할 때는 **저장된 예시 구성 불러오기**를 선택한다.
+2. 진행자, 질문 방향, 관찰할 자리, 라운드와 seed를 고른다. 구성이 바뀌면 동일 모델과 seed로 원 구성도 실행한다.
+3. 새로운 구성을 실행할 때는 OpenRouter API 키와 JSON 응답을 지원하는 모델 ID를 입력한다. 완료하면 검토의견과 근거를 비교하고 JSON으로 내려받을 수 있다.
 
 키는 페이지 메모리에만 보관한다. 공청회 자료와 직접 추가한 관점은 선택한 모델의 요청으로 OpenRouter에 전송된다. 다른 페이지로 이동하거나 새로고침하면 해당 페이지에서 생성한 실행 결과도 사라진다.
 
@@ -52,6 +52,14 @@ node demo/scripts/fidelity.mjs --sources /path/to/hearing-texts
 ```
 
 각 사례가 완료되면 `web/public/data/fidelity.json`에 반영한다. 중간 응답과 추출 결과는 `.fidelity-cache/`에 보관한다. 최종 결과는 자동 채점이며 사람 검수 전이다. 원문과 파일 이름은 [검증 설계](../docs/validation.md) 및 스크립트에서 확인할 수 있다.
+
+## 페르소나 비교 결과 갱신
+
+```bash
+node demo/scripts/export-persona-data.mjs /path/to/persona-ablation-runs
+```
+
+실험의 매니페스트와 저장된 108개 결과를 확인하고, 익명화한 자리와 공개 근거 요약만 포함한 `web/public/data/persona-comparisons.json`을 만든다. 요약 통계와 결과의 모델·프로토콜·프로필 버전이 일치해야 한다.
 
 ## 배포
 

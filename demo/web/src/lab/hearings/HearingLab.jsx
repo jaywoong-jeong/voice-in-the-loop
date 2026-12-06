@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowLeft, ChevronDown, LoaderCircle } from "lucide-react";
 import { useHearingData } from "./useHearingData.js";
 import { casePath } from "./model.js";
+import { validationPath } from "./components/Validation.jsx";
 import Workspace from "./components/Workspace.jsx";
 import CaseLibrary from "./components/CaseLibrary.jsx";
 import "./hearing-lab.css";
@@ -19,8 +20,9 @@ export default function HearingLab() {
   const { cases, citizens, runs, suite, ready, error } =
     useHearingData({ caseId });
   useEffect(() => {
-    if (!caseId && query.get("case"))
-      location.replace(casePath(query.get("case")));
+    if (!caseId && query.get("case")) location.replace(casePath(query.get("case")));
+    if (caseId && location.pathname.split("/")[3] === "validation")
+      location.replace(validationPath(caseId, "validation", Object.fromEntries(query)));
   }, [caseId]);
   const item = cases.find((c) => c.id === caseId);
   return (
@@ -79,8 +81,8 @@ export default function HearingLab() {
               </details>
               <div className="demo-links">
                 {item.category !== "citizen" && <>
-                  <a href={`${casePath(item.id)}/validation`}>실제 기록과 L1·L2 검증</a>
-                  <a href={`/rehearsal?case=${encodeURIComponent(item.id)}`}>이 사례로 새 공청회</a>
+                  <a href={validationPath(item.id)}>실제 기록과 L1·L2 검증</a>
+                  <a href={`/rehearsal/${encodeURIComponent(item.id)}${query.get("run") ? `?saved=${encodeURIComponent(query.get("run"))}` : ""}`}>이 구성으로 리허설</a>
                 </>}
               </div>
             </header>

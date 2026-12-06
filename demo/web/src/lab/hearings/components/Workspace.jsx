@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   ArrowRight,
   ChevronDown,
@@ -19,13 +19,38 @@ import Sources from "./Sources.jsx";
 import EvidenceDrawer from "./EvidenceDrawer.jsx";
 import RepeatSummary from "./RepeatSummary.jsx";
 import RunPicker from "./RunPicker.jsx";
+import Validation from "./Validation.jsx";
 import ProcessComparison from "./ProcessComparison.jsx";
 import { conditionGroups, independentRuns } from "../process.js";
+
+const replayTabs = [
+  ["trajectory", "진행 기록 비교"],
+  ["process", "구성·반복 결과"],
+  ["conclusions", "검토의견 비교"],
+  ["sources", "기록과 규칙"],
+];
+const evaluationTabs = [["validation", "L1·L2 검증"], ["record", "비교 근거"]];
+const readTab = () => new URLSearchParams(location.search).get("tab") ?? "trajectory";
 
 export default function Workspace({ item, runs, suite, initialSelection = null }) {
   const [compositionOpen, setCompositionOpen] = useState(false);
   const [selection, setSelection] = useState(initialSelection);
-  const [tab, setTab] = useState("trajectory");
+  const tabs = item.category === "citizen" ? replayTabs : [...replayTabs, ...evaluationTabs];
+  const [routeTab, setRouteTab] = useState(readTab);
+  const tab = tabs.some(([id]) => id === routeTab) ? routeTab : "trajectory";
+  const showEvaluation = tab === "validation" || tab === "record";
+  useEffect(() => {
+    const read = () => setRouteTab(readTab());
+    window.addEventListener("popstate", read);
+    return () => window.removeEventListener("popstate", read);
+  }, []);
+  function setTab(value) {
+    if (value === tab) return;
+    const url = new URL(location.href);
+    url.searchParams.set("tab", value);
+    history.pushState(null, "", url);
+    setRouteTab(value);
+  }
   const [inspect, setInspect] = useState(null);
   const ids = selection ?? defaultComparison(runs);
   const selected = ids.map((id) => runs.find((run) => run.id === id)).filter(Boolean);
@@ -68,6 +93,23 @@ export default function Workspace({ item, runs, suite, initialSelection = null }
           기록과 진행 규칙 <ChevronRight size={14} />
         </button>
       </div>
+      <div
+        className="hl-result-tabs"
+        role="tablist"
+        aria-label="실행 결과 보기"
+      >
+        {tabs.map(([id, label]) => (
+          <button
+            key={id}
+            role="tab"
+            aria-selected={tab === id}
+            onClick={() => setTab(id)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      {showEvaluation ? <Validation key={tab} item={item} savedRuns={runs} tab={tab} /> : (
       <div className={`hl-experiment-grid ${tab === "trajectory" ? "hl-room-view" : ""}`}>
         <div className={`hp-composition-shell ${compositionOpen ? "is-open" : "is-collapsed"}`}>
           <button className="hp-composition-toggle" aria-expanded={compositionOpen} aria-controls="hearing-composition" onClick={() => setCompositionOpen(value => !value)}><span>저장된 구성 <small>{roster.length}{item.category === "citizen" ? "개 관점" : "명"} 선택</small></span><ChevronDown size={15} /></button>
@@ -140,7 +182,7 @@ export default function Workspace({ item, runs, suite, initialSelection = null }
               ))}
           </div>
           {item.category !== "citizen" && <p className="hl-compute-note demo-links">
-            <a href={`/rehearsal?case=${encodeURIComponent(item.id)}`}>다른 구성으로 새 공청회 실행</a>
+            <a href={`/rehearsal/${encodeURIComponent(item.id)}${selected.length ? `?saved=${encodeURIComponent((selected[1] ?? selected[0]).id)}` : ""}`}>다른 구성으로 새 공청회 실행</a>
           </p>}
         </aside>
         </div>
@@ -186,27 +228,6 @@ export default function Workspace({ item, runs, suite, initialSelection = null }
               </button>
             </div>
           )}
-          <div
-            className="hl-result-tabs"
-            role="tablist"
-            aria-label="실행 결과 보기"
-          >
-            {[
-              ["trajectory", "진행 기록 비교"],
-              ["process", "구성·반복 결과"],
-              ["conclusions", "검토의견 비교"],
-              ["sources", "기록과 규칙"],
-            ].map(([id, label]) => (
-              <button
-                key={id}
-                role="tab"
-                aria-selected={tab === id}
-                onClick={() => setTab(id)}
-              >
-                {label}
-              </button>
-            ))}
-          </div>
           {tab === "process" && <ProcessComparison item={item} selected={selected} runs={runs} inspect={setInspect} suite={suite} onChoose={chooseGroup} onRepeat={chooseRepetition} />}
           {tab === "trajectory" && <RoundtableComparison item={item} selected={selected} runs={runs} onChoose={chooseGroup} onRepeat={chooseRepetition} onInspect={setInspect} />}
           {tab === "conclusions" && (
@@ -232,6 +253,7 @@ export default function Workspace({ item, runs, suite, initialSelection = null }
           )}
         </div>
       </div>
+      )}
       <div className="hl-boundary">
         <FileText size={16} />
         <p>

@@ -10,3 +10,4 @@ export const fetchRuns = (caseId) =>
   load(caseId ? `/runs/${encodeURIComponent(caseId)}.json` : "/runs/index.json");
 export const fetchFidelity = () => load("/fidelity.json");
 export const fetchSuite = () => load("/suite.json");
+export const fetchPersonaComparisons = () => load("/persona-comparisons.json");

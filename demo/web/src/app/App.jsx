@@ -5,17 +5,14 @@ import "./public-demo.css";
 
 const HearingLab = lazy(() => import("../lab/hearings/HearingLab.jsx"));
 
-const Validation = lazy(() => import("../lab/hearings/components/Validation.jsx"));
 const Rehearsal = lazy(() => import("../rehearsal/Rehearsal.jsx"));
 const Experiments = lazy(() => import("../experiments/Experiments.jsx"));
 
 function route(path) {
   if (path === "/") return { area: "home", view: <Landing /> };
-  const validation = path.match(/^\/(?:cases|lab)\/([a-z0-9-]+)\/validation$/);
-  if (validation) return { area: "cases", view: <Validation caseId={validation[1]} /> };
   if (/^\/(?:cases|lab)(?:\/|$)/.test(path)) return { area: "cases", view: <HearingLab /> };
-  if (path === "/rehearsal") return { area: "rehearsal", view: <Rehearsal /> };
-  if (path === "/experiments") return { area: "experiments", view: <Experiments /> };
+  if (/^\/rehearsal(?:\/[a-z0-9-]+(?:\/(?:run|compare))?)?$/.test(path)) return { area: "rehearsal", view: <Rehearsal /> };
+  if (/^\/experiments(?:\/(?:persona|topics|runs))?$/.test(path)) return { area: "experiments", view: <Experiments /> };
   return {
     area: "",
     view: (
